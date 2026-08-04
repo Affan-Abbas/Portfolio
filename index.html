@@ -180,11 +180,11 @@
 
   /* CERTS + EDU */
   .split{ display:grid; grid-template-columns:1fr 1fr; gap:48px; }
-  .list-card{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:26px; }
-  .list-card h3{ font-size:15px; font-family:'JetBrains Mono',monospace; text-transform:uppercase; letter-spacing:.06em; color:var(--ink-soft); margin-bottom:16px; }
-  .list-card .row{ display:flex; justify-content:space-between; padding:12px 0; border-top:1px solid var(--line); font-size:15px; }
-  .list-card .row:first-of-type{ border-top:none; }
-  .list-card .row span:last-child{ color:var(--ink-faint); font-family:'JetBrains Mono',monospace; font-size:12.5px; }
+  .footnote{
+    text-align:center; font-size:14px; color:var(--ink-faint);
+    max-width:56ch; margin:0 auto;
+  }
+  #credentials{ padding:40px 0; }
 
   /* CONTACT */
   .contact{ background:var(--ink); color:#fff; border-bottom:none; }
@@ -308,9 +308,9 @@
     </div>
     <div class="about-text">
       <span class="section-tag">About</span>
-      <p>Mohammad is a <strong>Webmaster and Web Developer</strong> based in Dubai, currently running the full website portfolio for the American University in the Emirates — 25+ WordPress sites and 300+ pages, from server to front end.</p>
-      <p>His work spans the entire lifecycle of a site: sitting with the Provost, VP for Research, Academic Affairs, Student Enrollment, and College Deans to plan layout and content, building it out in <strong>Elementor and custom WordPress</strong>, wiring up <strong>REST APIs and CRMs</strong> for lead automation, then keeping it fast, discoverable, and online through <strong>WHM server administration, SEO, and performance tuning</strong>.</p>
-      <p>Before web development, he spent two years as a <strong>Programmer at Tata Consultancy Services</strong>, building ITSM tooling on BMC Remedy and ServiceNow — and leading security drills and access audits as the team's Security Deployment Lead.</p>
+      <p>Mohammad is a <strong>Webmaster and Web Developer</strong> based in Dubai. He runs the entire website operation for the American University in the Emirates — making sure every site looks right, works properly, and stays online.</p>
+      <p>His work covers the full journey of a website: meeting with university leadership to plan what a page should say and look like, building it out, connecting it to the systems that manage inquiries and leads, and then keeping it fast, easy to find on Google, and running smoothly day to day.</p>
+      <p>Before web development, he spent two years as a <strong>Programmer at Tata Consultancy Services</strong>, building internal tools for enterprise IT support teams — and leading his team's security drills and access reviews.</p>
     </div>
   </div>
 </section>
@@ -395,13 +395,17 @@
           <h3>Web Developer / Webmaster</h3>
           <div class="co">American University in the Emirates</div>
           <ul>
-            <li>Act as webmaster and server administrator, managing hosting and uptime via WHM across 25+ WordPress sites (300+ pages).</li>
-            <li>Plan sites directly with the Provost, VP for Research, Academic Affairs, Student Enrollment, and College Deans.</li>
-            <li>Build and maintain WordPress themes/plugins with Elementor, Zion Builder, and Gutenberg.</li>
-            <li>Integrate REST APIs and CRMs (LeadSquare, Meritto) for automated lead management.</li>
-            <li>Run SEO reporting and Google Tag Manager tracking for the Marketing team.</li>
-            <li>Create and manage Mailchimp email campaigns with the Digital Marketing Officer.</li>
-            <li>Review and correct critical content across academic and marketing pages before publication.</li>
+            <li>Runs the university's website infrastructure end-to-end — server, WordPress, and everything in between.</li>
+            <li>Manages hosting and uptime through WHM across 25+ live sites and 300+ pages.</li>
+            <li>Plans new sites directly with university leadership — the Provost, VP for Research, Academic Affairs, Student Enrollment, and College Deans — on layout, structure, and content.</li>
+            <li>Builds and customizes WordPress themes and plugins using Elementor, Zion Builder, and Gutenberg.</li>
+            <li>Connects sites to the CRMs (LeadSquare, Meritto) that turn visitor activity into managed leads.</li>
+            <li>Sets up Google Tag Manager and reviews site traffic to guide the Marketing team's decisions.</li>
+            <li>Runs SEO reporting and keeps pages fast, accessible, and easy to find.</li>
+            <li>Builds and sends Mailchimp email campaigns alongside the Digital Marketing Officer.</li>
+            <li>Reviews and corrects content across academic and marketing pages before anything goes live.</li>
+            <li>Coordinates with IT, Software, Digital Marketing, and Graphic Design on design requests and fixes.</li>
+            <li>Helps pull together the digital side of major university events — conferences, car shows, concerts.</li>
           </ul>
           <span class="badge">WordPress</span><span class="badge">WHM</span><span class="badge">SEO</span><span class="badge">Mailchimp</span>
         </div>
@@ -414,7 +418,8 @@
           <div class="co">Freelance</div>
           <ul>
             <li>Designed and built WordPress sites for a UAE-based trading company and an India-based travel company.</li>
-            <li>Used Elementor, Hostinger, Astra Themes, and custom CSS.</li>
+            <li>Handled everything from layout to launch — design, build, content, and deployment.</li>
+            <li>Worked with Elementor, Hostinger, Astra Themes, and custom CSS to fit each brand.</li>
           </ul>
           <span class="badge">WordPress</span><span class="badge">Elementor</span>
         </div>
@@ -427,11 +432,17 @@
           <div class="co">Tata Consultancy Services Ltd</div>
           <ul>
             <li>Built and supported ITSM workflows on BMC Remedy and ServiceNow for enterprise telecom clients.</li>
-            <li>Designed database queries for scheduled and ad-hoc client reporting; automated reports via cronjobs.</li>
-            <li>Configured RBE auto-assignment rules and data-import tooling for ticket auto-closure.</li>
-            <li>Handled roughly 30% of monthly incidents, requests, and reports.</li>
-            <li>Served as Security Deployment Lead — access provisioning, internal audits, and business continuity drills.</li>
-            <li>Received the On the Spot Award, TCS 2020.</li>
+            <li>Designed database queries for scheduled AR reports, Smart Reporting, and ad-hoc client requests.</li>
+            <li>Automated recurring reports through cronjobs, cutting down manual reporting work.</li>
+            <li>Configured RBE rules to auto-assign tickets to the right resolver groups.</li>
+            <li>Set up a data-import tool to auto-close Netcool-recon tickets.</li>
+            <li>Debugged issues across SRD, SRM, and Work Order flows, working closely with clients and colleagues on fixes.</li>
+            <li>Monitored tool performance and resolved issues through configuration changes and server restarts.</li>
+            <li>Handled roughly 30% of the team's monthly incidents, requests, and reports.</li>
+            <li>Helped integrate BMC Remedy with external tools and guided clients through workflow changes.</li>
+            <li>Completed two major tool upgrade activities without disruption to service.</li>
+            <li>Took on the Security Deployment Lead role — granting and revoking access to project assets, leading internal audits and business continuity drills, and keeping the team's security documentation current.</li>
+            <li>Earned the On the Spot Award, TCS 2020.</li>
           </ul>
           <span class="badge">BMC Remedy</span><span class="badge">ServiceNow</span><span class="badge">SQL</span>
         </div>
@@ -492,8 +503,8 @@
       <div class="interests-grid">
         <div class="interest-item">
           <span class="glyph mono">01</span>
-          <h3>Shayari &amp; poetry</h3>
-          <p>Writes shayari and poetry in his own time.</p>
+          <h3>Poetry &amp; shayari</h3>
+          <p>Likes poetry and shayari.</p>
         </div>
         <div class="interest-item">
           <span class="glyph mono">02</span>
@@ -505,23 +516,24 @@
           <h3>History &amp; culture</h3>
           <p>Reads widely on history and culture — interests that keep shifting from one topic to the next.</p>
         </div>
+        <div class="interest-item">
+          <span class="glyph mono">04</span>
+          <h3>Cooking</h3>
+          <p>Likes cooking in his free time.</p>
+        </div>
+        <div class="interest-item">
+          <span class="glyph mono">05</span>
+          <h3>Aeroplanes &amp; maps</h3>
+          <p>Drawn to aeroplanes and maps — how things are routed, charted, and connected.</p>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
 <section id="credentials">
-  <div class="wrap split">
-    <div class="list-card">
-      <h3>Certifications</h3>
-      <div class="row"><span>ITIL v3</span><span>Simplilearn</span></div>
-      <div class="row"><span>ServiceNow CSA</span><span>In Progress</span></div>
-    </div>
-    <div class="list-card">
-      <h3>Education</h3>
-      <div class="row"><span>Bachelor of Business Administration (Computer Applications)</span><span>2016–2019</span></div>
-      <div class="row"><span>Pune University, India</span><span></span></div>
-    </div>
+  <div class="wrap">
+    <p class="footnote">ITIL v3 certified (Simplilearn), currently working towards ServiceNow CSA — BBA in Computer Applications, Pune University.</p>
   </div>
 </section>
 
